@@ -12,8 +12,7 @@ MAIN_KEYBOARD = ReplyKeyboardMarkup(
         [MENU_DRIVER],
         [MENU_BRAND],
         *([[MENU_PAYOUT]] if PAYOUT_BOT else []),
-        ["📞 Bog'lanish uchun"],
-        ["📍 Ofis manzili"],
+        ["📞 Bog'lanish uchun", "📍 Ofis manzili"],
     ],
     resize_keyboard=True,
 )
