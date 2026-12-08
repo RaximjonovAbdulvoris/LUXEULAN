@@ -61,3 +61,23 @@ venv/bin/python -m unittest discover -s tests -v
 
 Testlar Telegramga xabar yubormaydi. Jonli tekshiruvda test haydovchi arizasi,
 Brend guruhiga yuborish, operator izohi va arxivlashni alohida sinang.
+
+## LUXE uchun berilgan sozlamalar
+
+Bot: @luxeulan_bot. Park telefoni: +998 33 366-50-50. Admin: @WBLUXE_TAXI.
+Xarita: https://yandex.uz/maps/-/CXHMYDmp
+
+| Guruh | ID |
+|---|---|
+| Ariza 01 | -5552750998 |
+| Ariza 02 | -5365573568 |
+| Ariza 03 | -5303697319 |
+| Ariza 04 | -5395211376 |
+| Brend | -5434942610 |
+| Arxiv | -5590320321 |
+| Boshqa park | -5285159224 |
+
+Bu qiymatlar `.env.example`ga kiritilgan. `OTHER_PARK_GROUP` saqlanadi,
+LORD manbasidagi operator oqimida alohida boshqa parkka o‘tkazish tugmasi yo‘q.
+Ofis rasmi va yozma manzil hali berilmagan. Kanal/Instagram/pul yechish boti
+berilmaganligi sababli eski park havolalari ko‘rsatilmaydi.

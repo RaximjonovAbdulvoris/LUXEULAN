@@ -10,6 +10,7 @@ DRIVER_GROUPS = [value for i in range(1, 5)
 BRAND_GROUP = os.environ.get("BRAND_GROUP", "").strip()
 
 ARCHIVE_GROUP = os.environ.get("ARCHIVE_GROUP", "")
+OTHER_PARK_GROUP = os.environ.get("OTHER_PARK_GROUP", "").strip()
 
 TEMPLATES_DIR = os.path.join(os.path.dirname(__file__), "templates")
 
